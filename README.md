@@ -1,6 +1,6 @@
 <h1 align="center">
     Well hello,
-    <img align="top" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&vCenter=true&color=9FE21F&width=250&lines=nice+to+see+you+here!;long+time+no+see!;welcome+to+my+profile!" alt="Typing SVG" />
+    <img align="top" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&vCenter=true&color=#47D45A&width=250&lines=nice+to+see+you+here!;long+time+no+see!;welcome+to+my+profile!" alt="Typing SVG" />
 </h1>
 
 <h2>Who</h2>
